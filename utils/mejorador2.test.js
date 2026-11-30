@@ -9,10 +9,10 @@ describe('mejoramor', () => {
   var segundaCompra = mejoramor(45, 4, 20, 3)
 
   it(`con 50 cookies compra, da ${deSobra}`, () => {
-    expect(deSobra).toEqual([20, 4])   // toEqual porque devuelve un array
+    expect(deSobra).toEqual([30, 4])   // toEqual porque devuelve un array
   })
   it(`con 21 cookies compra, da ${justoEncima}`, () => {
-    expect(justoEncima).toEqual([3, 4])
+    expect(justoEncima).toEqual([1, 4])
   })
   it(`si ya tenia la mejora la suma otra vez, da ${segundaCompra}`, () => {
     expect(segundaCompra).toEqual([25, 7])
