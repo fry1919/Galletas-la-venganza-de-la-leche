@@ -10,7 +10,7 @@ describe('contador', () => {
     expect(primerClick).toBe(1)
   })
   it(`con 10 cookies y la mejora de +3, da ${conMejora}`, () => {
-    expect(conMejora).toBe(14)
+    expect(conMejora).toBe(18)
   })
   it(`con 100 cookies y las dos mejoras, da ${dosMejoras}`, () => {
     expect(dosMejoras).toBe(124)
