@@ -3,8 +3,8 @@ import { contador } from './contador.js'
 
 describe('contador', () => {
   var primerClick = contador(1, 10)   // primer click, sin mejoras
-  var conMejora = contador(12, 4)    // click con la mejora de +3 (1 + 3)
-  var dosMejoras = contador(30, 24) // click con las dos mejoras (1 + 3 + 20)
+  var conMejora = contador(10, 4)    // click con la mejora de +3 (1 + 3)
+  var dosMejoras = contador(100, 24) // click con las dos mejoras (1 + 3 + 20)
 
   it(`primer click sin mejoras, da ${primerClick}`, () => {
     expect(primerClick).toBe(11)
